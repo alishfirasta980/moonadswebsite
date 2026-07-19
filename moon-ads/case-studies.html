@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Case Studies · Moon Ads</title>
+<meta name="description" content="Proof that diagnosis beats execution. Three business mysteries, investigated and solved." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;1,200;1,300;1,400&family=Caveat:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/pages.css" />
+<style>
+  /* case files · page-specific rhythm only */
+  .case-file{padding-top:clamp(80px,12vh,150px);padding-bottom:clamp(80px,12vh,150px)}
+  .case-file .file-head{max-width:640px;margin-bottom:clamp(40px,6vh,70px)}
+  .case-file .case-meta{display:flex;gap:28px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin:22px 0 18px}
+  .case-file h2{font-weight:200;font-size:clamp(24px,2.8vw,44px);line-height:1.25;max-width:16em}
+  .case-file h2 em{font-style:italic;font-weight:300}
+  .file-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,110px);align-items:start}
+  .file-link{
+    display:inline-block;margin-top:clamp(28px,4vh,44px);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;
+    border-bottom:1px solid rgba(242,240,235,.35);padding-bottom:6px;
+    transition:border-color .4s var(--ease);
+  }
+  .file-link:hover{border-color:var(--paper)}
+  .file-link .arrow{display:inline-block;margin-left:.5em;transition:transform .5s var(--ease)}
+  .file-link:hover .arrow{transform:translateX(8px)}
+  .scope{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);line-height:2.2;margin-top:18px}
+  .shot{
+    border:1px solid var(--line);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;
+    background:rgba(242,240,235,.02);
+  }
+  .shot span{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+  @media (max-width:820px){
+    .file-grid{grid-template-columns:1fr}
+    .file-grid .side-obj{order:-1}
+  }
+</style>
+</head>
+<body>
+
+<div class="grid-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<svg id="moon-progress" viewBox="0 0 44 44" aria-hidden="true">
+  <circle class="track" cx="22" cy="22" r="18"/>
+  <circle class="fill" cx="22" cy="22" r="18"/>
+</svg>
+
+<header>
+  <a class="wordmark" href="index.html">Moon <i>Ads</i></a>
+  <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div id="menu" role="dialog" aria-label="Navigation">
+  <nav>
+    <a href="index.html"><span class="n">01</span>Home</a>
+    <a href="case-studies.html" aria-current="page"><span class="n">02</span>Case Studies</a>
+    <a href="services.html"><span class="n">03</span>Services</a>
+    <a href="about.html"><span class="n">04</span>About</a>
+    <a href="insights.html"><span class="n">05</span>Insights</a>
+    <a href="resources.html"><span class="n">06</span>Resources</a>
+    <a href="contact.html"><span class="n">07</span>Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <span>Business growth consultancy</span>
+    <span>info@phoenixcreative.in</span>
+  </div>
+</div>
+
+<main>
+
+  <div id="spine" aria-hidden="true"><i class="track"></i><i class="fill"></i></div>
+
+  <!-- chapter opening -->
+  <section class="page-head chapter">
+    <div>
+      <p class="meta">Chapter 02 · Case files</p>
+      <h1 class="split" data-reveal>Every stalled business is a mystery. Here are five we <em>solved.</em></h1>
+      <p class="lede">Five clients, five different problems. The pattern holds: the brief is a symptom, the diagnosis is the work.</p>
+    </div>
+    <div class="head-obj" data-depth="12">
+      <svg class="obj" viewBox="0 0 340 300" aria-hidden="true" data-assemble>
+        <line class="soft" x1="40" y1="70" x2="300" y2="70" data-draw/>
+        <line class="soft" x1="40" y1="130" x2="300" y2="130" data-draw/>
+        <line class="soft" x1="40" y1="190" x2="300" y2="190" data-draw/>
+        <circle class="dot" cx="170" cy="130" r="5"/>
+        <circle data-draw cx="170" cy="130" r="40"/>
+        <line data-draw x1="198" y1="158" x2="230" y2="190"/>
+      </svg>
+      <p class="figcap"><b>fig. 2.0</b> the file is never the case</p>
+    </div>
+    <div class="conduit" style="top:48%;width:54%" aria-hidden="true"><i></i><b></b></div>
+  </section>
+
+  <!-- FILE 01 · Bowlful -->
+  <section class="case-file chapter">
+    <span class="ghost" aria-hidden="true">01</span>
+    <div class="file-head">
+      <p class="meta">File 01 · Food & beverage</p>
+      <div class="case-meta"><span>Bowlful</span><span>2023</span></div>
+      <h2 class="split" data-reveal>A bowl-food brand with appetite appeal and no ordering habit.</h2>
+    </div>
+    <div class="file-grid">
+      <div>
+        <div class="prose" data-fade>
+          <p>We built the brand identity, a website designed to be ordered from, and performance campaigns priced against real unit economics. The work turned first tastes into a repeat routine.</p>
+        </div>
+        <p class="scope" data-fade>Brand identity · Website · Performance marketing · Content</p>
+        <a class="file-link" href="mailto:info@phoenixcreative.in?subject=Request%3A%20Bowlful%20case%20file">Request the full file, with numbers<span class="arrow">→</span></a>
+      </div>
+      <div class="side-obj center" data-depth="8">
+        <div class="shot" data-fade><span>Bowlful</span></div>
+        <p class="figcap"><b>fig. 2.1</b> the brand, built to reorder</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILE 02 · Rehab Centre -->
+  <section class="case-file chapter">
+    <span class="ghost" aria-hidden="true">02</span>
+    <div class="file-head">
+      <p class="meta">File 02 · Healthcare</p>
+      <div class="case-meta"><span>Rehab Centre</span><span>2022</span></div>
+      <h2 class="split" data-reveal>Families choose care at a difficult moment. Trust has to arrive first.</h2>
+    </div>
+    <div class="file-grid">
+      <div>
+        <div class="prose" data-fade>
+          <p>Positioning and a website written for the people actually deciding, with search campaigns tuned to intent rather than volume. Calm, clear, and findable when it matters.</p>
+        </div>
+        <p class="scope" data-fade>Positioning · Website · Google Ads · Content</p>
+        <a class="file-link" href="mailto:info@phoenixcreative.in?subject=Request%3A%20Rehab%20Centre%20case%20file">Request the full file, with numbers<span class="arrow">→</span></a>
+      </div>
+      <div class="side-obj center" data-depth="8">
+        <div class="shot" data-fade><span>Rehab Centre</span></div>
+        <p class="figcap"><b>fig. 2.2</b> built for the hardest decision</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILE 03 · Endo Heal -->
+  <section class="case-file chapter">
+    <span class="ghost" aria-hidden="true">03</span>
+    <div class="file-head">
+      <p class="meta">File 03 · Health & wellness</p>
+      <div class="case-meta"><span>Endo Heal</span><span>2023</span></div>
+      <h2 class="split" data-reveal>A health brand whose patients had questions before they had trust.</h2>
+    </div>
+    <div class="file-grid">
+      <div>
+        <div class="prose" data-fade>
+          <p>Brand identity, patient-education content, and a site that answers before it asks. Social and creative campaigns followed the same principle: teach first, sell second.</p>
+        </div>
+        <p class="scope" data-fade>Brand identity · Website · Social media · Content creation</p>
+        <a class="file-link" href="mailto:info@phoenixcreative.in?subject=Request%3A%20Endo%20Heal%20case%20file">Request the full file, with numbers<span class="arrow">→</span></a>
+      </div>
+      <div class="side-obj center" data-depth="8">
+        <div class="shot" data-fade><span>Endo Heal</span></div>
+        <p class="figcap"><b>fig. 2.3</b> answers before asks</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILE 04 · Lozano -->
+  <section class="case-file chapter">
+    <span class="ghost" aria-hidden="true">04</span>
+    <div class="file-head">
+      <p class="meta">File 04 · Lifestyle</p>
+      <div class="case-meta"><span>Lozano</span><span>2024</span></div>
+      <h2 class="split" data-reveal>A lifestyle label launching into a loud market.</h2>
+    </div>
+    <div class="file-grid">
+      <div>
+        <div class="prose" data-fade>
+          <p>Positioning before promotion: identity, campaign photography, and a launch sequence that made the brand legible before it made it loud.</p>
+        </div>
+        <p class="scope" data-fade>Brand identity · Photography · Creative campaigns · Meta Ads</p>
+        <a class="file-link" href="mailto:info@phoenixcreative.in?subject=Request%3A%20Lozano%20case%20file">Request the full file, with numbers<span class="arrow">→</span></a>
+      </div>
+      <div class="side-obj center" data-depth="8">
+        <div class="shot" data-fade><span>Lozano</span></div>
+        <p class="figcap"><b>fig. 2.4</b> positioning before promotion</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILE 05 · House of Zavi -->
+  <section class="case-file chapter">
+    <span class="ghost" aria-hidden="true">05</span>
+    <div class="file-head">
+      <p class="meta">File 05 · Fashion</p>
+      <div class="case-meta"><span>House of Zavi</span><span>2024</span></div>
+      <h2 class="split" data-reveal>A fashion house that needed commerce to match the craft.</h2>
+    </div>
+    <div class="file-grid">
+      <div>
+        <div class="prose" data-fade>
+          <p>Identity, lookbook photography, and a Shopify storefront built around the collection. Social and campaign work followed the brand, not the trend cycle.</p>
+        </div>
+        <p class="scope" data-fade>Brand identity · Shopify · Photography · Social media</p>
+        <a class="file-link" href="mailto:info@phoenixcreative.in?subject=Request%3A%20House%20of%20Zavi%20case%20file">Request the full file, with numbers<span class="arrow">→</span></a>
+      </div>
+      <div class="side-obj center" data-depth="8">
+        <div class="shot" data-fade><span>House of Zavi</span></div>
+        <p class="figcap"><b>fig. 2.5</b> commerce to match the craft</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- what the files share -->
+  <section class="section-pad chapter">
+    <blockquote class="pullquote" data-fade>Five industries. Five briefs. One pattern: the request was never the problem.</blockquote>
+  </section>
+
+  <!-- next chapter -->
+  <section class="next-chapter chapter">
+    <a class="prev-link" href="index.html">← Back · Home</a>
+    <a href="services.html">
+      <p class="meta">Next · Chapter 03</p>
+      <h2>How the same investigation works on <em>your</em> business<span class="arrow">→</span></h2>
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Moon Ads</span>
+  <span>Made with restraint</span>
+  <a href="index.html">Home</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="assets/pages.js"></script>
+</body>
+</html>

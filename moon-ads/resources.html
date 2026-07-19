@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Resources · Moon Ads</title>
+<meta name="description" content="Practical tools for diagnosing your own growth: worksheets, scorecards, and frameworks. Use them before you hire anyone, including us." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;1,200;1,300;1,400&family=Caveat:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/pages.css" />
+<style>
+  .tool{padding-top:clamp(70px,10vh,120px);padding-bottom:clamp(70px,10vh,120px)}
+  .tool .head-block{max-width:600px}
+  .tool-list{max-width:720px;counter-reset:q}
+  .q-item{display:grid;grid-template-columns:56px 1fr;gap:clamp(16px,2.5vw,40px);padding:clamp(16px,2.5vh,26px) 0;border-top:1px solid var(--line);align-items:baseline}
+  .q-item:last-child{border-bottom:1px solid var(--line)}
+  .q-item .idx{font-size:11px;letter-spacing:.2em;color:var(--grey)}
+  .q-item p{color:var(--grey);font-size:14.5px;max-width:56ch}
+  .q-item p b{color:var(--paper);font-weight:400}
+  .formula{
+    border:1px solid var(--line);padding:clamp(22px,3vw,40px);max-width:640px;
+    font-variant-numeric:tabular-nums;position:relative;margin:clamp(28px,4vh,44px) 0;
+  }
+  .formula .board-label{position:absolute;top:-9px;left:24px;background:var(--bg);padding:0 12px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--grey)}
+  .formula p{font-size:15px;color:var(--paper);letter-spacing:.04em}
+  .file-link{
+    display:inline-block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;
+    border-bottom:1px solid rgba(242,240,235,.35);padding-bottom:6px;transition:border-color .4s var(--ease);
+  }
+  .file-link:hover{border-color:var(--paper)}
+  .file-link .arrow{display:inline-block;margin-left:.5em;transition:transform .5s var(--ease)}
+  .file-link:hover .arrow{transform:translateX(8px)}
+  .formula small{display:block;margin-top:14px;color:var(--grey);font-size:13px;letter-spacing:0}
+</style>
+</head>
+<body>
+
+<div class="grid-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<svg id="moon-progress" viewBox="0 0 44 44" aria-hidden="true">
+  <circle class="track" cx="22" cy="22" r="18"/>
+  <circle class="fill" cx="22" cy="22" r="18"/>
+</svg>
+
+<header>
+  <a class="wordmark" href="index.html">Moon <i>Ads</i></a>
+  <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div id="menu" role="dialog" aria-label="Navigation">
+  <nav>
+    <a href="index.html"><span class="n">01</span>Home</a>
+    <a href="case-studies.html"><span class="n">02</span>Case Studies</a>
+    <a href="services.html"><span class="n">03</span>Services</a>
+    <a href="about.html"><span class="n">04</span>About</a>
+    <a href="insights.html"><span class="n">05</span>Insights</a>
+    <a href="resources.html" aria-current="page"><span class="n">06</span>Resources</a>
+    <a href="contact.html"><span class="n">07</span>Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <span>Business growth consultancy</span>
+    <span>info@phoenixcreative.in</span>
+  </div>
+</div>
+
+<main>
+
+  <div id="spine" aria-hidden="true"><i class="track"></i><i class="fill"></i></div>
+
+  <!-- opening -->
+  <section class="page-head chapter">
+    <div>
+      <p class="meta">Chapter 06 · Tools</p>
+      <h1 class="split" data-reveal>Diagnose yourself first. Everything here works <em>without us.</em></h1>
+      <p class="lede">Working versions of the tools we use inside engagements. Used honestly, they teach something uncomfortable within the hour.</p>
+    </div>
+    <div class="head-obj" data-depth="12">
+      <svg class="obj" viewBox="0 0 340 300" aria-hidden="true" data-assemble>
+        <rect data-draw x="60" y="40" width="220" height="220"/>
+        <line class="soft" x1="60" y1="100" x2="280" y2="100" data-draw/>
+        <line class="soft" x1="60" y1="160" x2="280" y2="160" data-draw/>
+        <line class="soft" x1="60" y1="220" x2="280" y2="220" data-draw/>
+        <circle class="dot" cx="90" cy="70" r="5"/>
+      </svg>
+      <p class="figcap"><b>fig. 6.0</b> the worksheet is the mirror</p>
+    </div>
+    <div class="conduit" style="top:48%;width:54%" aria-hidden="true"><i></i><b></b></div>
+  </section>
+
+  <!-- TOOL 01: Growth Diagnosis Worksheet -->
+  <section class="tool chapter">
+    <span class="ghost" aria-hidden="true">01</span>
+    <div class="head-block">
+      <p class="meta">No. 01 · Worksheet</p>
+      <h2 class="split" data-reveal>The growth diagnosis worksheet.</h2>
+    </div>
+    <div class="prose" data-fade>
+      <p>Answer these eight questions in writing, in one sitting, without looking anything up. Where your answers are vague, your problem usually lives.</p>
+    </div>
+    <div class="tool-list" data-fade>
+      <div class="q-item"><span class="idx">Q1</span><p>In one sentence, without the word "more": <b>what is your growth problem?</b></p></div>
+      <div class="q-item"><span class="idx">Q2</span><p>Do you make money on a customer's <b>first</b> purchase? Do you know, or do you believe?</p></div>
+      <div class="q-item"><span class="idx">Q3</span><p>What percentage of this quarter's revenue came from customers you already had last quarter?</p></div>
+      <div class="q-item"><span class="idx">Q4</span><p>Who signed off on your three largest lost deals, and had they heard of you before the deal began?</p></div>
+      <div class="q-item"><span class="idx">Q5</span><p>When did you last speak to a customer who <b>left</b>? What did they say, verbatim?</p></div>
+      <div class="q-item"><span class="idx">Q6</span><p>If your marketing budget doubled tomorrow, which number would improve, and which would merely get bigger?</p></div>
+      <div class="q-item"><span class="idx">Q7</span><p>What are you deliberately ignoring? If the answer is "nothing," that is the finding.</p></div>
+      <div class="q-item"><span class="idx">Q8</span><p>Which of your current activities would survive if you had to <b>prove</b> each one's contribution?</p></div>
+    </div>
+    <p class="note" style="margin-top:28px">vague answer = start digging there</p>
+  </section>
+
+  <!-- TOOL 02: CAC Reality Calculator -->
+  <section class="tool chapter">
+    <span class="ghost" aria-hidden="true">02</span>
+    <div class="head-block">
+      <p class="meta">No. 02 · Calculator</p>
+      <h2 class="split" data-reveal>The CAC reality check.</h2>
+    </div>
+    <div class="prose" data-fade>
+      <p>Most companies compute acquisition cost in the most flattering possible way. Run the honest version once:</p>
+    </div>
+    <div class="formula" data-fade>
+      <span class="board-label">The honest version</span>
+      <p>true CAC = (all sales + marketing costs, including salaries and tools) ÷ new customers</p>
+      <small>Then compare it against first-order contribution margin, not revenue. If true CAC exceeds first-order margin, growth currently makes you poorer, and the repayment must come from retention you can prove, not retention you hope for.</small>
+    </div>
+    <div class="prose" data-fade>
+      <p>Three outcomes are possible. <strong>CAC below first-order margin:</strong> scale with confidence. <strong>CAC repaid within two purchases you can prove:</strong> scale carefully, watching cohorts. <strong>Anything else:</strong> stop buying growth and fix the loop first. The most valuable quarter may be the one where you don't spend.</p>
+    </div>
+  </section>
+
+  <!-- TOOL 03: Business Health Scorecard -->
+  <section class="tool chapter">
+    <span class="ghost" aria-hidden="true">03</span>
+    <div class="head-block">
+      <p class="meta">No. 03 · Scorecard</p>
+      <h2 class="split" data-reveal>The business health scorecard.</h2>
+    </div>
+    <div class="prose" data-fade>
+      <p>Score each line 0 (no idea), 1 (roughly), or 2 (documented and current). Ten is possible. Below six, diagnosis will find something material.</p>
+    </div>
+    <div class="tool-list" data-fade>
+      <div class="q-item"><span class="idx">S1</span><p>Unit economics per product or plan, including fulfilment and support cost.</p></div>
+      <div class="q-item"><span class="idx">S2</span><p>Cohort retention curves, not averages, for the last four quarters.</p></div>
+      <div class="q-item"><span class="idx">S3</span><p>Win/loss reasons for the last twenty deals, from the buyer's mouth, not the sales team's notes.</p></div>
+      <div class="q-item"><span class="idx">S4</span><p>Where each marketing rupee went last quarter and what it verifiably returned.</p></div>
+      <div class="q-item"><span class="idx">S5</span><p>The one sentence your best customer would use to describe why they stay.</p></div>
+    </div>
+  </section>
+
+  <!-- TOOL 04: Agency Hiring Checklist -->
+  <section class="tool chapter">
+    <span class="ghost" aria-hidden="true">04</span>
+    <div class="head-block">
+      <p class="meta">No. 04 · Checklist</p>
+      <h2 class="split" data-reveal>Twelve questions to ask any agency before you sign. Including us.</h2>
+    </div>
+    <div class="tool-list" data-fade>
+      <div class="q-item"><span class="idx">01</span><p>"What would make you refuse this brief?" <b>Hope for a real answer.</b> A firm with no refusal conditions has no diagnosis.</p></div>
+      <div class="q-item"><span class="idx">02</span><p>"What will you need from us before you spend anything?" Hope for: data, customer access, time with the founder.</p></div>
+      <div class="q-item"><span class="idx">03</span><p>"Which number will prove this failed?" If they can't name their own kill-metric, they plan to reinterpret the results.</p></div>
+      <div class="q-item"><span class="idx">04</span><p>"Who exactly will do the work?" Hope to meet them now, not after signature.</p></div>
+      <div class="q-item"><span class="idx">05</span><p>"What did your last disappointing engagement teach you?" Everyone has one. Only honest firms can describe theirs.</p></div>
+      <div class="q-item"><span class="idx">06</span><p>"What happens in month one?" Hope for questions and investigation. Fear a media plan.</p></div>
+      <div class="q-item"><span class="idx">07</span><p>"How does this end?" Good engagements have an exit built in. Retainers that only ever renew are a business model, not a service.</p></div>
+      <div class="q-item"><span class="idx">08</span><p>"What should we be doing that has nothing to do with you?" The best advisors routinely recommend work they can't bill.</p></div>
+      <div class="q-item"><span class="idx">09</span><p>"Show us a case where the answer wasn't more marketing." If every case ends in a bigger budget, you've met a vendor, not a consultant.</p></div>
+      <div class="q-item"><span class="idx">10</span><p>"What do you need to believe for your plan to work?" Strategies rest on assumptions. Ask to see them.</p></div>
+      <div class="q-item"><span class="idx">11</span><p>"How will our team be different when you leave?" Hope for capability transfer, not dependency.</p></div>
+      <div class="q-item"><span class="idx">12</span><p>"Why us?" If the answer would fit any company your size, so will the strategy.</p></div>
+    </div>
+  </section>
+
+  <!-- TOOL 05 + 06 compact -->
+  <section class="tool chapter">
+    <span class="ghost" aria-hidden="true">05</span>
+    <div class="head-block">
+      <p class="meta">No. 05, 06 &amp; 07</p>
+      <h2 class="split" data-reveal>Two deeper tools, and the company profile.</h2>
+    </div>
+    <div class="row-item" data-fade>
+      <span class="idx">05</span>
+      <div><h3>Offer evaluation framework</h3><p>Four tests: urgency, comparability, second-purchase logic, and proof. They predict whether an offer can carry paid acquisition before you spend on it.</p></div>
+    </div>
+    <div class="row-item" data-fade>
+      <span class="idx">06</span>
+      <div><h3>Founder growth playbook</h3><p>The sequence for founder-led companies moving from founder-sold to system-sold revenue, including the one transition most get backwards.</p></div>
+    </div>
+    <div class="row-item" data-fade>
+      <span class="idx">07</span>
+      <div><h3>Company profile</h3><p>Who we are, what we run, and how engagements work, in one document.</p>
+      <a class="file-link" style="margin-top:18px" href="assets/moon-ads-company-profile.pdf" download>Download the company profile (PDF)<span class="arrow">→</span></a></div>
+    </div>
+    <p class="note" style="margin-top:28px">write to us. no forms, no funnels</p>
+  </section>
+
+  <!-- next chapter -->
+  <section class="next-chapter chapter">
+    <a class="prev-link" href="insights.html">← Back · Insights</a>
+    <a href="contact.html">
+      <p class="meta">Next · Chapter 07</p>
+      <h2>If the worksheet found something, <em>begin</em><span class="arrow">→</span></h2>
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Moon Ads</span>
+  <span>Made with restraint</span>
+  <a href="index.html">Home</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="assets/pages.js"></script>
+</body>
+</html>
